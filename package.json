@@ -1,0 +1,12 @@
+{
+  "name": "ai-support-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "dev": "npx wrangler pages dev",
+    "deploy": "npx wrangler pages deploy"
+  },
+  "engines": { "node": ">=20" }
+}
